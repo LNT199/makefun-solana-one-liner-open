@@ -1,0 +1,1 @@
+# makefun-solana-one-liner-open
